@@ -237,7 +237,9 @@ HR-Analytics-Project/
 │   └── HR_Analytics.pbix
 │
 └── README.md
+```
 
+---
 ## License
 
 This project is intended for educational and portfolio purposes.
